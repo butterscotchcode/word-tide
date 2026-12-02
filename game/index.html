@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WORD TIDE — a word game where the letters are drowning. Spell words from a sinking 3x3 rack before the tide takes them.">
+<title>Word Tide — Rescue the letters before they drown</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #062a42; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Word Tide: spell words from sinking letter tiles before the tide takes them"></canvas>
+<noscript><p style="color:#f7f3e8;font-family:sans-serif;text-align:center;padding-top:40vh">Word Tide needs JavaScript to play.</p></noscript>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
